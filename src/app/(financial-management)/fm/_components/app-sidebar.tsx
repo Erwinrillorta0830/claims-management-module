@@ -33,12 +33,7 @@ import {
 
 const data = {
     navMain: [
-        {
-            title: "Dashboard",
-            url: "/fm/",
-            icon: LayoutDashboard,
-            isActive: true,
-        },
+
         {
             title: "Claims Management",
             url: "#",
@@ -51,67 +46,7 @@ const data = {
                 { title: "Transmittal History", url: "/fm/claims-management/transmittal-history" },
             ],
         },
-        {
-            title: "General Ledger",
-            url: "/fm/general-ledger",
-            icon: BookOpen,
-            isActive: true,
-        },
-        {
-            title: "Accounts Receivable",
-            url: "/fm/accounts-receivable",
-            icon: Receipt,
-            isActive: true,
-        },
-        {
-            title: "Accounts Payable",
-            url: "/fm/accounts-payable",
-            icon: HandCoins,
-            isActive: true,
-        },
-        {
-            title: "Cash & Bank Management",
-            url: "/fm/cash-bank-management",
-            icon: Landmark,
-            isActive: true,
-        },
-        {
-            title: "Budget & Cost Control",
-            url: "/fm/budget-cost-control",
-            icon: PiggyBank,
-            isActive: true,
-        },
-        {
-            title: "Tax & Regulatory Compliance",
-            url: "/fm/tax-regulatory-compliance",
-            icon: Scale,
-            isActive: true,
-        },
-        {
-            title: "Fixed Asset Accounting",
-            url: "/fm/fixed-asset-accounting",
-            icon: Wallet,
-            isActive: true,
-        },
-        {
-            title: "Cost Accounting",
-            url: "/fm/cost-accounting",
-            icon: Receipt,
-            isActive: true,
-        },
-        {
-            title: "Controls, Security & Audit",
-            url: "/fm/controls-security-audit",
-            icon: ShieldCheck,
-            isActive: true,
-        },
-        {
-            title: "Integration with Other Modules",
-            url: "/fm/integrate-with-other-modules",
-            icon: PlugZap,
-            isActive: true,
-        },
-    ],
+        ]
 }
 
 
